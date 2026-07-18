@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encodeur et décodeur Morse</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1 class="title">Encodeur et décodeur Morse</h1>
+
+        <section class="card">
+            <h2>Texte vers Morse</h2>
+
+            <label for="latinInput" class="label">Entrez un texte</label>
+            <input type="text" id="latinInput" class="input">
+
+            <button id="encodeButton" class="button">Encoder</button>
+
+            <p id="morseResult" class="result"></p>
+        </section>
+
+        <section class="card">
+            <h2>Morse vers texte</h2>
+
+            <label for="morseInput" class="label">Entrez du Morse</label>
+            <input type="text" id="morseInput" class="input">
+
+            <button id="decodeButton" class="button">Décoder</button>
+
+            <p id="latinResult" class="result"></p>
+        </section>
+    </main>
+</body>
+</html>
