@@ -1,26 +1,24 @@
-# 📡 Encodeur et Décodeur Morse
+# 📡 Morse Encoder & Decoder
 
-Projet réalisé dans le cadre de la formation **Ada Tech School**.
+Une application web permettant d'encoder un texte en **code Morse** et de décoder un message **Morse** en texte.
 
-## 📖 Description
+Ce projet a été réalisé dans le cadre de la formation **Ada Tech School** afin de mettre en pratique les bases de **HTML**, **CSS** et **JavaScript**.
 
-Cette application web permet :
+---
 
-- d'encoder un texte en **code Morse** ;
-- de décoder un message en **texte**.
+## 📸 Aperçu
 
-L'application a été développée en **HTML**, **CSS** et **JavaScript** sans bibliothèque externe.
+![Capture de l'application](assets/screenshot.png)
 
 ---
 
 ## ✨ Fonctionnalités
 
-- Conversion de texte vers le code Morse
-- Conversion du code Morse vers le texte
-- Interface moderne avec effet *glassmorphism*
-- Design inspiré d'une station radio militaire vintage
-- Arrière-plan thématique sur les communications Morse
-- Responsive sur les principaux écrans
+- 🔤 Encodage d'un texte en code Morse
+- 📡 Décodage d'un message Morse en texte
+- 🎨 Interface inspirée d'une station radio militaire vintage
+- 📱 Design responsive
+- ⚡ Conversion instantanée
 
 ---
 
@@ -29,15 +27,18 @@ L'application a été développée en **HTML**, **CSS** et **JavaScript** sans b
 - HTML5
 - CSS3
 - JavaScript (ES6)
+- Google Fonts (Oswald & IBM Plex Mono)
 
 ---
 
-## 📂 Structure du projet
+## 📁 Structure du projet
 
 ```text
-.
+kata-morse/
+│
 ├── assets/
-│   └── Morse.png
+│   ├── Morse.png
+│   └── screenshot.png
 ├── index.html
 ├── style.css
 ├── script.js
@@ -48,35 +49,35 @@ L'application a été développée en **HTML**, **CSS** et **JavaScript** sans b
 
 ## 🚀 Installation
 
-1. Cloner le dépôt
+1. Cloner le dépôt :
 
 ```bash
-git clone <https://github.com/RSylvain-75/Decodeur-de-morse.git>
+git clone https://github.com/votre-utilisateur/kata-morse.git
 ```
 
-2. Ouvrir le dossier
+2. Accéder au dossier du projet :
 
 ```bash
 cd kata-morse
 ```
 
-3. Ouvrir `index.html`
-
-ou lancer un serveur local (Live Server par exemple).
+3. Ouvrir le fichier `index.html` dans votre navigateur ou utiliser une extension comme **Live Server**.
 
 ---
 
-## 📷 Aperçu
+## 📚 Compétences mises en pratique
 
-L'application propose :
-
-- un encodeur Morse
-- un décodeur Morse
-- une interface inspirée des anciens systèmes de transmission radio.
+- Manipulation du DOM
+- Création et utilisation de fonctions JavaScript
+- Manipulation des tableaux (`split`, `map`, `join`)
+- Utilisation d'objets JavaScript
+- Gestion des événements (`click`)
+- Mise en page avec CSS
+- Responsive Design
 
 ---
 
-## 👨‍💻 Auteur
+## 👤 Auteur
 
 **Sylvain Riso**
 
